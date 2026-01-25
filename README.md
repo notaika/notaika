@@ -1,7 +1,14 @@
 ## Hi there, I'm Aika! 🌙
 ### → About Me
 
-I got into coding because of my heavy interest in puzzle and idle automation video games.
+I'm your typical gaming nerd with a long history and deep interest in tech + computers. I actually got into coding because of my heavy interest in puzzle and idle automation video games, writing and optimizing scripts to do all the boring stuff for me. I transitioned from studying cells at UBC (BSc in Cellular Biology) to studying code at BCIT (CST). 
+
+Turns out, debugging CRISPR-Cas9 off-target effects and debugging a Java loop require the same amount of patience and way too much caffeine. 🤯
+
+#### Some fun facts...
+- I have two velcro-golden retrievers that insist they are suitable lap dogs.
+- My favourite video games are basically just visual/gamified IDEs (Factorio, Farmer Was Replaced, Hacknet, etc.)
+- I have a soft spot for the aesthetic of 8-bit RPGs and cozy farming sims.
 
 ### → Currently...
 - I'm currently a Term 2 student, studying Computer Systems Technology at BCIT.
@@ -9,7 +16,7 @@ I got into coding because of my heavy interest in puzzle and idle automation vid
 - I recently got a BBL P1S 3D printer, during my free time I dabble a bit in 3D Modeling and learning Fusion360.
 
 ### → Languages and Tools
-**My Main Stack**
+**Main Stack**
 <br>
 ![HTML](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -28,18 +35,3 @@ I got into coding because of my heavy interest in puzzle and idle automation vid
 <br>
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-
-<!--
-**notaika/notaika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
